@@ -95,7 +95,7 @@
 
 1. Клонируйте репозиторий:
 ```bash
-git clone https://github.com/ваш-ник/homography_tool.git
+git clone https://github.com/IvanZhmakov/HomographyTool.git
 cd homography_tool
 ```
 2. Создайте и активируйте виртуальное окружение:
